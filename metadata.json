@@ -1,0 +1,6 @@
+{
+  "name": "Expiry-to-Profit: DeadStock Rescue Engine",
+  "description": "Predictive spoilage risk analytics, dynamic discount & anchor bundle engine, and 1-click WhatsApp flash-sale hub for local micro-retailers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
